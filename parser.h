@@ -5,3 +5,5 @@
 int parse_string(const char *str);
 
 #endif
+// 统计文件行数
+int count_file_lines(const char *filename);
